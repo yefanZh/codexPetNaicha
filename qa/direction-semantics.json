@@ -1,0 +1,29 @@
+{
+  "ok": true,
+  "reviewed_by": "independent-final-visual-qa-worker",
+  "directions": [
+    {"direction":"000","verdict":"pass","expected":"up","observed":"centered head with clear upward gaze","reason":"Horizontal pose is bilateral; eyes and lifted muzzle read unmistakably up."},
+    {"direction":"022.5","verdict":"pass","expected":"up-right","observed":"nose and eyes turn screen-right while gaze stays up","reason":"Both required axes are visible at normal pet size."},
+    {"direction":"045","verdict":"pass","expected":"up-right","observed":"screen-right head turn with upward quadrant","reason":"Rightward muzzle and elevated eyes preserve the ordered arc."},
+    {"direction":"067.5","verdict":"pass","expected":"up-right","observed":"strong screen-right profile with upward quadrant","reason":"The pose advances continuously toward 090."},
+    {"direction":"090","verdict":"pass","expected":"right","observed":"unmistakable screen-right profile","reason":"Nose, pupils and head yaw clearly point to the viewer's right."},
+    {"direction":"112.5","verdict":"warning","expected":"down-right","observed":"nose and eyes screen-right with a subtle downward tilt","reason":"Vertical axis is somewhat subtle, but labeled loop order confirms down-right without reversal."},
+    {"direction":"135","verdict":"warning","expected":"down-right","observed":"visible nose and eye direction remains screen-right with clear downward quadrant","reason":"Blind horizontal warning is minor; labeled normal-size face and loop context show down-right."},
+    {"direction":"157.5","verdict":"warning","expected":"down-right","observed":"visible nose and eye direction remains screen-right with clear downward quadrant","reason":"Blind horizontal warning is minor; the pose flows directly into 180 down."},
+    {"direction":"180","verdict":"pass","expected":"down","observed":"centered bilateral pose with unmistakably lowered head and gaze","reason":"The hard downward cardinal is clear."},
+    {"direction":"202.5","verdict":"pass","expected":"down-left","observed":"nose and eyes screen-left with clear downward tilt","reason":"Both required axes are visible and begin the left half of the loop."},
+    {"direction":"225","verdict":"pass","expected":"down-left","observed":"screen-left profile in a clear downward quadrant","reason":"The pose advances continuously toward 270."},
+    {"direction":"247.5","verdict":"warning","expected":"down-left","observed":"nose and eyes screen-left with a subtle downward tilt","reason":"Blind vertical ambiguity is minor; labeled loop order confirms down-left without reversal."},
+    {"direction":"270","verdict":"pass","expected":"left","observed":"unmistakable screen-left profile","reason":"Nose, pupils and head yaw clearly point to the viewer's left."},
+    {"direction":"292.5","verdict":"pass","expected":"up-left","observed":"nose and eyes screen-left with clear upward tilt","reason":"Both required axes are visible at normal pet size."},
+    {"direction":"315","verdict":"pass","expected":"up-left","observed":"screen-left profile in a clear upward quadrant","reason":"The pose advances continuously toward the loop closure."},
+    {"direction":"337.5","verdict":"pass","expected":"up-left","observed":"nose and eyes screen-left with clear upward tilt","reason":"The pose lands one readable step before 000 up."}
+  ],
+  "review_warnings": [
+    "112.5 vertical ambiguity accepted by labeled ordered-loop review",
+    "135 and 157.5 horizontal blind misclassification accepted because the visible face points screen-right",
+    "247.5 vertical ambiguity accepted by labeled ordered-loop review",
+    "000 and 022.5 top alpha gaps are intentional background between ear tips",
+    "continuity metric outliers show no visible snap, identity change, or scale pop"
+  ]
+}
